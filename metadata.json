@@ -1,0 +1,5 @@
+{
+  "name": "AquaFlow Design Pro",
+  "description": "A high-precision engineering tool for water treatment plant design, optimizing coagulant doses for DOC removal, pH correction, sludge production estimates, and chemical storage sizing using industry-standard formulas like WRc TR189.",
+  "requestFramePermissions": []
+}
